@@ -64,6 +64,8 @@ Desenvolvedor full stack com foco em **automação de processos**, **integraçã
 <h2>📊 GitHub Stats</h2>
 
 <div align="center">
+  <img src="https://streak-stats.demolab.com/?user=weslley-larroza&locale=pt_BR&hide_border=true&border_radius=10&background=14162B&stroke=2A2F5C&ring=5B66F5&fire=8C95FF&currStreakNum=E8E9F3&sideNums=E8E9F3&currStreakLabel=8C95FF&sideLabels=C9CCE0&dates=8D92AD" alt="Sequência de contribuições no GitHub" />
+  <br/><br/>
   <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=weslley-larroza&show_icons=true&bg_color=14162B&title_color=8C95FF&text_color=C9CCE0&icon_color=5B66F5&hide_border=true&border_radius=10&rank_icon=github" alt="Estatísticas do GitHub" />
   <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=weslley-larroza&layout=compact&bg_color=14162B&title_color=8C95FF&text_color=C9CCE0&hide_border=true&border_radius=10" alt="Linguagens mais usadas" />
 </div>
