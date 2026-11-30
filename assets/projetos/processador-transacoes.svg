@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="170" viewBox="0 0 420 170" role="img" aria-label="Processador de transações">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3D4BE0"/><stop offset="1" stop-color="#8C95FF"/></linearGradient></defs>
+<style>.tag{font:600 11px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#8C95FF;letter-spacing:.4px} .title{font:700 19px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#E8E9F3} .desc{font:400 13px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#C9CCE0} .chip{font:600 11.5px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#D6D9FF}</style>
+<rect x=".5" y=".5" width="419" height="169" rx="14" fill="#14162B" stroke="#2A2F5C"/>
+<rect x="24" y="0" width="56" height="3" rx="1.5" fill="url(#g)"/>
+<text x="24" y="32" class="tag">Back-end · Distribuído</text>
+<text x="24" y="58" class="title">Processador de transações</text>
+<text x="24" y="84" class="desc">Correto com mensagens duplicadas, fora de</text><text x="24" y="103" class="desc">ordem e várias instâncias ao mesmo tempo.</text><rect x="24" y="128" width="64" height="24" rx="12" fill="#222760"/><text x="56.0" y="144" text-anchor="middle" class="chip">NestJS</text><rect x="96" y="128" width="93" height="24" rx="12" fill="#222760"/><text x="142.5" y="144" text-anchor="middle" class="chip">PostgreSQL</text><rect x="197" y="128" width="43" height="24" rx="12" fill="#222760"/><text x="218.5" y="144" text-anchor="middle" class="chip">SQS</text><rect x="248" y="128" width="64" height="24" rx="12" fill="#222760"/><text x="280.0" y="144" text-anchor="middle" class="chip">Docker</text>
+</svg>
