@@ -5,7 +5,6 @@
 
 <a href="https://weslleylarroza.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=8C95FF&center=true&vCenter=true&width=620&lines=Menos+trabalho+manual%2C+mais+tempo+para+o+que+importa.;APIs+REST+em+C%23%2F.NET+e+Python;Rob%C3%B4s+RPA+que+tiram+horas+de+trabalho+manual;Apps+web+e+mobile+offline-first" alt="Menos trabalho manual, mais tempo para o que importa." /></a>
 
-<br/>
 
 <a href="https://weslleylarroza.com"><img src="https://img.shields.io/badge/Portf%C3%B3lio-weslleylarroza.com-3D4BE0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio" /></a>
 <a href="https://www.linkedin.com/in/weslley-larroza-b8bb57213"><img src="https://img.shields.io/badge/LinkedIn-Weslley%20Larroza-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -67,8 +66,6 @@ Desenvolvedor full stack com foco em **automação de processos**, **integraçã
 <div align="center">
   <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=weslley-larroza&show_icons=true&bg_color=14162B&title_color=8C95FF&text_color=C9CCE0&icon_color=5B66F5&hide_border=true&border_radius=10&rank_icon=github" alt="Estatísticas do GitHub" />
   <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=weslley-larroza&layout=compact&bg_color=14162B&title_color=8C95FF&text_color=C9CCE0&hide_border=true&border_radius=10" alt="Linguagens mais usadas" />
-<br/>
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=weslley-larroza&bg_color=14162B&color=C9CCE0&title_color=8C95FF&line=5B66F5&point=8C95FF&area=true&area_color=3D4BE0&hide_border=true&radius=10&custom_title=Contribui%C3%A7%C3%B5es%20nos%20%C3%BAltimos%2031%20dias" alt="Gráfico de contribuições nos últimos 31 dias" />
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:3D4BE0,45:222760,100:14162B" alt="" />
