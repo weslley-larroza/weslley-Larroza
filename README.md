@@ -1,67 +1,38 @@
-<h1 align="left"> Goodnight World !!</h1>
+# Weslley Larroza
+
+**Desenvolvedor full stack** com foco em automação de processos, integração de sistemas e APIs REST.
+Trabalho com C#/.NET, Python, JavaScript e Flutter, e venho da infraestrutura de TI, o que me ajuda a entender o problema da operação antes de escrever o código.
+
+[Portfólio](https://weslleylarroza.com) · [LinkedIn](https://www.linkedin.com/in/weslley-larroza-b8bb57213) · [E-mail](mailto:weslleylarroza@outlook.com)
 
 ---
 
-<h6>
-Graduado em Análise e Desenvolvimento de Sistemas e apaixonado por tecnologia. Desenvolvo soluções que unem automação, infraestrutura e desenvolvimento full stack, buscando sempre aprendizado constante e boas práticas.
-</h6>
+### O que eu faço
 
----
+- **Automação de processos (RPA):** robôs que tiram do manual tarefas repetitivas de áreas fiscais, financeiras e operacionais.
+- **Back-end e APIs:** APIs REST em C#/.NET e Python (FastAPI, Flask), integrações entre sistemas, planilhas e bancos de dados.
+- **Aplicações web e mobile:** front-end em JavaScript e apps Flutter offline-first.
+- **Dados:** SQL Server, PostgreSQL e Supabase, consultas e relatórios.
 
-<h1>🚀 Sobre mim</h1>
-<h6>
-🎓 Graduado em <b>ADS</b> com foco em desenvolvimento de sistemas.<br>
-💼 Atuo na área de <b>Infraestrutura de TI e Desenvolvimento</b>.<br>
-🛠️ Desenvolvo <b>projetos práticos</b> corporativos e pessoais em:<br>
-&nbsp;&nbsp;&nbsp;• <b>C# & Python</b> → APIs REST, automações e integrações de sistemas.<br>
-&nbsp;&nbsp;&nbsp;• <b>Flutter</b> → aplicativos móveis com gerenciamento de estado, filas e reenvio automático.<br>
-&nbsp;&nbsp;&nbsp;• <b>SQL Server</b> → consultas otimizadas, relatórios e integrações para plataformas internas.<br>
-🌍 Interesse em expandir na área de <b>Desenvolvimento Full Stack</b> e <b>DevOps</b>.
-</h6>
+### Projetos em destaque
 
+| Projeto | O que é | Stack |
+| --- | --- | --- |
+| [LogiPlan](https://weslley-larroza.github.io/-Logiplan-demo/) | Planejamento 3D de carga: escolhe o veículo, importa os itens e vê o arranjo, o peso e a ocupação em 3D. | JavaScript, Plotly.js |
+| [Automação fiscal (RPA)](https://github.com/weslley-larroza/FCI-Automation-Suite) | Valida e transmite documentos fiscais em sistemas do governo, com conferência por visão computacional. Versão de demonstração. | Python, Playwright, OpenCV, Supabase |
+| [Processador de transações distribuído](https://github.com/weslley-larroza/Technical-Challenge---Distributed-Wagering-Processor) | Processa transações de vários provedores por HTTP e fila, correto com mensagens duplicadas, fora de ordem e várias instâncias. | TypeScript, NestJS, PostgreSQL, SQS, Docker |
+| [Arbitragem no EVE Online](https://github.com/weslley-larroza/eve-trade-circuit) | Consome a API oficial com OAuth e resolve qual carga e qual rota dão mais lucro por volume. | Python, API REST, OAuth |
 
----
+Mais projetos, formação e certificados em **[weslleylarroza.com](https://weslleylarroza.com)**.
 
-<h1>🧩 Especialidades</h1>
-<h6>
-- <b>Desenvolvimento Back-end & APIs</b> (C#, Python / FastAPI, Flask).<br>
-- <b>Automação de Processos e Integrações</b>.<br>
-- <b>Desenvolvimento Mobile com Flutter</b>.<br>
-- <b>Banco de Dados & SQL</b> (SQL Server, SQLite, consultas otimizadas).<br>
-- <b>Infraestrutura de TI & Redes</b> (suporte, administração e monitoramento).<br>
-</h6>
+### Tecnologias
 
----
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,python,js,ts,html,css,flutter,dart,postgres,sqlite,nestjs,docker,git,github,githubactions,linux&perline=17" alt="C#, .NET, Python, JavaScript, TypeScript, HTML, CSS, Flutter, Dart, PostgreSQL, SQLite, NestJS, Docker, Git, GitHub, GitHub Actions, Linux" />
+</p>
 
-<h1>⚙️ Linguagens e Ferramentas</h1>
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,python,flutter,dart,sqlite,mysql,git,github,html,css,js,vscode,pycharm,androidstudio,ubuntu" />
-</div>
+Também: SQL Server, Supabase, Playwright, OpenCV, Azure AI.
 
----
+### Formação
 
-<h1>📊 GitHub Stats</h1>
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=weslley-larroza&theme=tokyonight&hide_border=true" />
-</div>
-
-<div align="center">
-  <table border="0">
-    <tr>
-      <td>
-        <img height="180em" src="https://github-readme-stats-fast.vercel.app/api?username=weslley-larroza&show_icons=true&theme=tokyonight&hide_border=true" />
-      </td>
-      <td>
-        <img height="180em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=weslley-larroza&layout=compact&theme=tokyonight&hide_border=true" />
-      </td>
-    </tr>
-  </table>
-</div>
----
-
-<h1>📫 Contato</h1>
-<div align="left">
-  <a href="https://www.linkedin.com/in/weslley-larroza" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-</div>
+Tecnólogo em Análise e Desenvolvimento de Sistemas (Uniasselvi), com formação complementar em dados e IA: Bootcamp TOTVS de Engenharia de Dados e Machine Learning e trilhas preparatórias AI-102 e AI-900 (DIO).
