@@ -68,10 +68,7 @@ Desenvolvedor full stack com foco em **automação de processos**, **integraçã
   <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=weslley-larroza&show_icons=true&bg_color=14162B&title_color=8C95FF&text_color=C9CCE0&icon_color=5B66F5&hide_border=true&border_radius=10&rank_icon=github" alt="Estatísticas do GitHub" />
   <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=weslley-larroza&layout=compact&bg_color=14162B&title_color=8C95FF&text_color=C9CCE0&hide_border=true&border_radius=10" alt="Linguagens mais usadas" />
   <br/><br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/weslley-larroza/weslley-larroza/output/github-contribution-grid-snake-dark.svg" />
-    <img width="100%" src="https://raw.githubusercontent.com/weslley-larroza/weslley-larroza/output/github-contribution-grid-snake.svg" alt="Animação das contribuições no GitHub" />
-  </picture>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=weslley-larroza&bg_color=14162B&color=C9CCE0&title_color=8C95FF&line=5B66F5&point=8C95FF&area=true&area_color=3D4BE0&hide_border=true&radius=10&custom_title=Contribui%C3%A7%C3%B5es%20nos%20%C3%BAltimos%2031%20dias" alt="Gráfico de contribuições nos últimos 31 dias" />
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:3D4BE0,45:222760,100:14162B" alt="" />
