@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="170" viewBox="0 0 420 170" role="img" aria-label="Arbitragem no EVE Online">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3D4BE0"/><stop offset="1" stop-color="#8C95FF"/></linearGradient></defs>
+<style>.tag{font:600 11px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#8C95FF;letter-spacing:.4px} .title{font:700 19px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#E8E9F3} .desc{font:400 13px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#C9CCE0} .chip{font:600 11.5px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#D6D9FF}</style>
+<rect x=".5" y=".5" width="419" height="169" rx="14" fill="#14162B" stroke="#2A2F5C"/>
+<rect x="24" y="0" width="56" height="3" rx="1.5" fill="url(#g)"/>
+<text x="24" y="32" class="tag">Algoritmos · API</text>
+<text x="24" y="58" class="title">Arbitragem no EVE Online</text>
+<text x="24" y="84" class="desc">API oficial com OAuth e otimização de carga</text><text x="24" y="103" class="desc">e rota para o maior lucro por volume.</text><rect x="24" y="128" width="64" height="24" rx="12" fill="#222760"/><text x="56.0" y="144" text-anchor="middle" class="chip">Python</text><rect x="96" y="128" width="57" height="24" rx="12" fill="#222760"/><text x="124.5" y="144" text-anchor="middle" class="chip">OAuth</text><rect x="161" y="128" width="93" height="24" rx="12" fill="#222760"/><text x="207.5" y="144" text-anchor="middle" class="chip">Otimização</text>
+</svg>

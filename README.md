@@ -32,28 +32,16 @@ Desenvolvedor full stack com foco em **automação de processos**, **integraçã
 <div align="center">
 <table>
   <tr>
-    <td align="center" width="50%">
-      <a href="https://weslley-larroza.github.io/-Logiplan-demo/"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=weslley-larroza&repo=-Logiplan-demo&bg_color=14162B&title_color=8C95FF&text_color=C9CCE0&icon_color=5B66F5&hide_border=true&border_radius=10&description_lines_count=2" alt="LogiPlan" /></a>
-      <br/><sub><b>LogiPlan</b> · planejamento 3D de carga · <a href="https://weslley-larroza.github.io/-Logiplan-demo/">demo ao vivo</a></sub>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/weslley-larroza/FCI-Automation-Suite"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=weslley-larroza&repo=FCI-Automation-Suite&bg_color=14162B&title_color=8C95FF&text_color=C9CCE0&icon_color=5B66F5&hide_border=true&border_radius=10&description_lines_count=2" alt="Automação fiscal (RPA)" /></a>
-      <br/><sub><b>Automação fiscal (RPA)</b> · Python, Playwright, OpenCV</sub>
-    </td>
+    <td width="50%"><a href="https://weslley-larroza.github.io/-Logiplan-demo/"><img width="100%" src="assets/projetos/logiplan.svg" alt="LogiPlan: planejamento 3D de carga" /></a></td>
+    <td width="50%"><a href="https://github.com/weslley-larroza/FCI-Automation-Suite"><img width="100%" src="assets/projetos/automacao-fiscal.svg" alt="Automação fiscal com RPA" /></a></td>
   </tr>
   <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/weslley-larroza/Technical-Challenge---Distributed-Wagering-Processor"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=weslley-larroza&repo=Technical-Challenge---Distributed-Wagering-Processor&bg_color=14162B&title_color=8C95FF&text_color=C9CCE0&icon_color=5B66F5&hide_border=true&border_radius=10&description_lines_count=2" alt="Processador de transações distribuído" /></a>
-      <br/><sub><b>Processador de transações distribuído</b> · NestJS, PostgreSQL, SQS</sub>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/weslley-larroza/eve-trade-circuit"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=weslley-larroza&repo=eve-trade-circuit&bg_color=14162B&title_color=8C95FF&text_color=C9CCE0&icon_color=5B66F5&hide_border=true&border_radius=10&description_lines_count=2" alt="Arbitragem no EVE Online" /></a>
-      <br/><sub><b>Arbitragem no EVE Online</b> · Python, OAuth, otimização</sub>
-    </td>
+    <td width="50%"><a href="https://github.com/weslley-larroza/Technical-Challenge---Distributed-Wagering-Processor"><img width="100%" src="assets/projetos/processador-transacoes.svg" alt="Processador de transações distribuído" /></a></td>
+    <td width="50%"><a href="https://github.com/weslley-larroza/eve-trade-circuit"><img width="100%" src="assets/projetos/eve-trade-circuit.svg" alt="Arbitragem no EVE Online" /></a></td>
   </tr>
 </table>
 
-<sub>Mais projetos, formação e certificados em <a href="https://weslleylarroza.com"><b>weslleylarroza.com</b></a></sub>
+<sub>Clique em um card para abrir o projeto · mais projetos, formação e certificados em <a href="https://weslleylarroza.com"><b>weslleylarroza.com</b></a></sub>
 </div>
 
 ---
