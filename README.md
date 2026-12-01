@@ -21,7 +21,7 @@ Desenvolvedor full stack com foco em **automação de processos**, **integraçã
 - 🎓 Tecnólogo em **Análise e Desenvolvimento de Sistemas** (Uniasselvi)
 - 🤖 Construo robôs **RPA** que tiram do manual rotinas fiscais, financeiras e operacionais
 - 🔗 Desenvolvo **APIs e integrações** entre sistemas, planilhas e bancos de dados
-- 📱 Crio apps **web e mobile** com Flutter, inclusive offline-first
+- 📱 Crio apps **web e mobile** com Flutter, inclusive offline-first, integrados a APIs seguras e ao Amazon S3
 - 📚 Formação complementar em dados e IA: Bootcamp TOTVS de Engenharia de Dados e ML, trilhas preparatórias AI-102 e AI-900
 
 ---
@@ -30,6 +30,9 @@ Desenvolvedor full stack com foco em **automação de processos**, **integraçã
 
 <div align="center">
 <table>
+  <tr>
+    <td colspan="2"><a href="https://github.com/weslley-larroza/fotos-de-carga"><img width="100%" src="assets/projetos/fotos-de-carga.svg" alt="Fotos de Carga: plataforma multiempresa de fotos de carregamento" /></a></td>
+  </tr>
   <tr>
     <td width="50%"><a href="https://weslley-larroza.github.io/-Logiplan-demo/"><img width="100%" src="assets/projetos/logiplan.svg" alt="LogiPlan: planejamento 3D de carga" /></a></td>
     <td width="50%"><a href="https://github.com/weslley-larroza/FCI-Automation-Suite"><img width="100%" src="assets/projetos/automacao-fiscal.svg" alt="Automação fiscal com RPA" /></a></td>
@@ -50,7 +53,7 @@ Desenvolvedor full stack com foco em **automação de processos**, **integraçã
 <div align="center">
   <img src="https://skillicons.dev/icons?i=cs,dotnet,python,js,ts,html,css,flutter,dart&theme=dark" alt="C#, .NET, Python, JavaScript, TypeScript, HTML, CSS, Flutter, Dart" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=postgres,sqlite,nestjs,fastapi,flask,docker,git,github,githubactions,linux&theme=dark" alt="PostgreSQL, SQLite, NestJS, FastAPI, Flask, Docker, Git, GitHub, GitHub Actions, Linux" />
+  <img src="https://skillicons.dev/icons?i=php,postgres,mysql,sqlite,nestjs,fastapi,flask,aws,docker,git,github,githubactions,linux&theme=dark" alt="PHP, PostgreSQL, MySQL, SQLite, NestJS, FastAPI, Flask, AWS, Docker, Git, GitHub, GitHub Actions, Linux" />
   <br/><br/>
   <img src="https://img.shields.io/badge/SQL%20Server-14162B?style=flat-square&logo=microsoftsqlserver&logoColor=8C95FF" alt="SQL Server" />
   <img src="https://img.shields.io/badge/Supabase-14162B?style=flat-square&logo=supabase&logoColor=8C95FF" alt="Supabase" />
