@@ -146,7 +146,7 @@ def capa():
     # diagrama: entradas -> núcleo -> saídas
     ys = [110, 200, 290, 380]
     entradas = ["E-mail", "Planilha", "ERP", "Site sem API"]
-    saidas = [("API REST", c["saida"]), ("Painel web", c["saida"]), ("App mobile", c["saida"]), ("Robô RPA", c["robo"])]
+    saidas = [("Relatórios", c["saida"]), ("Painel web", c["saida"]), ("App mobile", c["saida"]), ("Robô RPA", c["robo"])]
     ex, ew = 584, 172
     nx, nw, ny, nh = 820, 150, 245, 150
     sx, sw = 1030, 150
@@ -170,8 +170,8 @@ def capa():
         corpo.append(no(sx, y, sw, 46, nome, cor, txt, porta_esq=True))
     # núcleo
     corpo.append(f'<rect x="{nx}" y="{ny-nh/2}" width="{nw}" height="{nh}" rx="12" fill="{c["painel"]}" stroke="{c["nucleo"]}" stroke-width="2.5"/>')
-    corpo.append(txt.t(nx + nw / 2, ny - 8, "weslley", "titulo", 30, c["texto"], anchor="middle"))
-    corpo.append(txt.t(nx + nw / 2, ny + 24, ".integrar()", "mono5", 17, c["nucleo"], anchor="middle"))
+    corpo.append(txt.t(nx + nw / 2, ny - 4, "API", "titulo", 40, c["texto"], anchor="middle"))
+    corpo.append(txt.t(nx + nw / 2, ny + 28, "/v1/integracao", "mono5", 15, c["nucleo"], anchor="middle"))
     # pacotes de dados correndo pelos fios
     css = []
     for k, (d, cor, atraso) in enumerate(pacotes):
