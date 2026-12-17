@@ -5,7 +5,11 @@
   </picture>
 </a>
 
-**[weslleylarroza.com](https://weslleylarroza.com)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/weslley-larroza-b8bb57213) &nbsp;·&nbsp; [weslleylarroza@outlook.com](mailto:weslleylarroza@outlook.com)
+<p>
+  <a href="https://weslleylarroza.com" title="weslleylarroza.com"><img src="assets/contato/site.svg" width="44" height="44" alt="Site: weslleylarroza.com" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/weslley-larroza-b8bb57213" title="LinkedIn"><img src="assets/contato/linkedin.svg" width="44" height="44" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:weslleylarroza@outlook.com" title="weslleylarroza@outlook.com"><img src="assets/contato/email.svg" width="44" height="44" alt="E-mail: weslleylarroza@outlook.com" /></a>
+</p>
 
 ## Sobre mim
 

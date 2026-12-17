@@ -292,10 +292,36 @@ def card(p):
     (SAIDA / f'{p["arq"]}.svg').write_text(svg(W, H, "".join(corpo), txt, rotulo), encoding="utf-8")
 
 
+# ---------------------------------------------------------------- ícones de contato
+def icones():
+    """Ícones de 48px na paleta da capa: site, LinkedIn e e-mail."""
+    c = COR
+    base = (f'<rect x="1" y="1" width="46" height="46" rx="10" fill="{c["painel"]}" '
+            f'stroke="{c["borda"]}" stroke-width="2"/>')
+    traco = f'fill="none" stroke="{c["texto"]}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"'
+    desenhos = {
+        "site": ("Site", f'<circle cx="24" cy="24" r="12" {traco}/>'
+                 f'<ellipse cx="24" cy="24" rx="5.5" ry="12" {traco}/>'
+                 f'<path d="M12 24h24M14 17.5h20M14 30.5h20" {traco}/>'),
+        "linkedin": ("LinkedIn", f'<rect x="13.5" y="21" width="4.4" height="13" rx="1" fill="{c["texto"]}"/>'
+                     f'<circle cx="15.7" cy="15.8" r="2.6" fill="{c["texto"]}"/>'
+                     f'<path d="M22 34V21h4.2v1.9c.9-1.4 2.5-2.3 4.6-2.3 3.4 0 5.2 2.1 5.2 6V34h-4.4v-6.9'
+                     f'c0-1.9-.8-2.9-2.3-2.9-1.6 0-2.9 1.1-2.9 3.1V34z" fill="{c["texto"]}"/>'),
+        "email": ("E-mail", f'<rect x="12" y="15" width="24" height="18" rx="3" {traco}/>'
+                  f'<path d="M13 17l11 8.5L35 17" {traco}/>'),
+    }
+    for arq, (rotulo, d) in desenhos.items():
+        (AQUI / "contato").mkdir(exist_ok=True)
+        (AQUI / "contato" / f"{arq}.svg").write_text(
+            f'<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" '
+            f'role="img" aria-label="{rotulo}">{base}{d}</svg>\n', encoding="utf-8")
+
+
 if __name__ == "__main__":
     SAIDA.mkdir(exist_ok=True)
     capa()
     capa_mobile()
     for p in PROJETOS:
         card(p)
+    icones()
     print("SVGs gerados em", AQUI)
