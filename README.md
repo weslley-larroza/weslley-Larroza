@@ -1,4 +1,4 @@
-<a href="https://weslleylarroza.com"><img width="100%" src="assets/capa.svg" alt="Weslley Larroza, desenvolvedor full stack em Itajaí, SC. Automatizo a operação com APIs, robôs RPA e apps." /></a>
+<a href="https://weslleylarroza.com"><img width="100%" src="assets/capa.svg" alt="Weslley Larroza, desenvolvedor full stack. Conecto sistemas que não se falam e automatizo o que ainda é manual: e-mail, planilha, ERP e sites sem API viram API REST, painel web, app mobile e robô RPA." /></a>
 
 **[weslleylarroza.com](https://weslleylarroza.com)** &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/weslley-larroza-b8bb57213) &nbsp;|&nbsp; [weslleylarroza@outlook.com](mailto:weslleylarroza@outlook.com)
 
