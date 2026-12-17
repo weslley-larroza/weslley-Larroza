@@ -109,12 +109,12 @@ def svg(w, h, corpo, txt, rotulo, css_extra=""):
 
 
 # ---------------------------------------------------------------- capa
-def no(x, y, w, h, rotulo, cor, txt, porta_esq=False, porta_dir=False):
+def no(x, y, w, h, rotulo, cor, txt, porta_esq=False, porta_dir=False, fs=17):
     """Nó do diagrama: caixa com o nome do sistema e portas de conexão."""
     c = COR
     p = [f'<rect x="{x}" y="{y-h/2}" width="{w}" height="{h}" rx="8" fill="{c["painel"]}" stroke="{c["borda"]}" stroke-width="2"/>',
          f'<circle cx="{x+20}" cy="{y}" r="5" fill="{cor}"/>',
-         txt.t(x + 34, y + 6, rotulo, "mono5", 17, c["texto"])]
+         txt.t(x + 34, y + fs * 0.35, rotulo, "mono5", fs, c["texto"])]
     if porta_esq:
         p.append(f'<circle cx="{x}" cy="{y}" r="5" fill="{c["tinta"]}" stroke="{cor}" stroke-width="2.5"/>')
     if porta_dir:
@@ -122,57 +122,35 @@ def no(x, y, w, h, rotulo, cor, txt, porta_esq=False, porta_dir=False):
     return "".join(p)
 
 
-def capa():
-    W, H = 1200, 500
-    txt = Texto()
+ENTRADAS = ["E-mail", "Planilha", "ERP", "Site sem API"]
+SAIDAS = [("Relatórios", "saida"), ("Painel web", "saida"), ("App mobile", "saida"), ("Robô RPA", "robo")]
+
+
+def diagrama(txt, ys, ex, ew, nx, nw, ny, nh, sx, sw, fs=17, nh_no=46):
+    """Entradas -> API -> saídas, com pacotes de dados animados nos fios."""
     c = COR
-    corpo = [f'<rect width="{W}" height="{H}" fill="{c["tinta"]}"/>']
-    # grade de pontos discreta, como a área de um editor de diagramas
-    corpo.append('<defs><pattern id="pt" width="24" height="24" patternUnits="userSpaceOnUse">'
-                 f'<circle cx="2" cy="2" r="1.3" fill="{c["borda"]}"/></pattern></defs>'
-                 f'<rect x="560" width="{W-560}" height="{H}" fill="url(#pt)"/>')
-
-    # texto
-    corpo.append(txt.t(64, 160, "Weslley Larroza", "titulo", 66, c["texto"], espaco=-1.2))
-    corpo.append(txt.t(66, 210, "Desenvolvedor full stack", "rotulo", 34, c["saida"]))
-    corpo.append(txt.t(66, 274, "// conecto sistemas que não se falam", "mono", 19, c["suave"]))
-    corpo.append(txt.t(66, 304, "// e automatizo o que ainda é manual", "mono", 19, c["suave"]))
-    xt = 66
-    for tec in ["C#/.NET", "Python", "TypeScript", "Flutter", "SQL"]:
-        corpo.append(txt.t(xt, 400, tec, "mono5", 18, c["entrada"]))
-        xt += largura(tec, "mono5", 18) + 20
-    corpo.append(txt.t(66, 432, "Itajaí, SC", "mono", 17, c["suave"]))
-
-    # diagrama: entradas -> núcleo -> saídas
-    ys = [110, 200, 290, 380]
-    entradas = ["E-mail", "Planilha", "ERP", "Site sem API"]
-    saidas = [("Relatórios", c["saida"]), ("Painel web", c["saida"]), ("App mobile", c["saida"]), ("Robô RPA", c["robo"])]
-    ex, ew = 584, 172
-    nx, nw, ny, nh = 820, 150, 245, 150
-    sx, sw = 1030, 150
-    fios, pacotes = [], []
+    corpo, fios, pacotes = [], [], []
+    passo = min(30, (nh - 60) / 3)
     for i, y in enumerate(ys):
         a = (ex + ew, y)
-        b = (nx, ny - 45 + i * 30)
+        b = (nx, ny - 1.5 * passo + i * passo)
         d = f"M{a[0]} {a[1]} C{a[0]+45} {a[1]} {b[0]-45} {b[1]} {b[0]} {b[1]}"
         fios.append(f'<path d="{d}" fill="none" stroke="{c["entrada"]}" stroke-width="2.5" opacity=".55"/>')
         pacotes.append((d, c["entrada"], i * 0.45))
-        a2 = (nx + nw, ny - 45 + i * 30)
+        a2 = (nx + nw, b[1])
         b2 = (sx, y)
-        cor_s = saidas[i][1]
+        cor_s = c[SAIDAS[i][1]]
         d2 = f"M{a2[0]} {a2[1]} C{a2[0]+40} {a2[1]} {b2[0]-40} {b2[1]} {b2[0]} {b2[1]}"
         fios.append(f'<path d="{d2}" fill="none" stroke="{cor_s}" stroke-width="2.5" opacity=".55"/>')
         pacotes.append((d2, cor_s, 1.6 + i * 0.45))
     corpo += fios
-    for i, (y, nome) in enumerate(zip(ys, entradas)):
-        corpo.append(no(ex, y, ew, 46, nome, c["entrada"], txt, porta_dir=True))
-    for i, (y, (nome, cor)) in enumerate(zip(ys, saidas)):
-        corpo.append(no(sx, y, sw, 46, nome, cor, txt, porta_esq=True))
-    # núcleo
+    for y, nome in zip(ys, ENTRADAS):
+        corpo.append(no(ex, y, ew, nh_no, nome, c["entrada"], txt, porta_dir=True, fs=fs))
+    for y, (nome, cor) in zip(ys, SAIDAS):
+        corpo.append(no(sx, y, sw, nh_no, nome, c[cor], txt, porta_esq=True, fs=fs))
     corpo.append(f'<rect x="{nx}" y="{ny-nh/2}" width="{nw}" height="{nh}" rx="12" fill="{c["painel"]}" stroke="{c["nucleo"]}" stroke-width="2.5"/>')
     corpo.append(txt.t(nx + nw / 2, ny - 4, "API", "titulo", 40, c["texto"], anchor="middle"))
     corpo.append(txt.t(nx + nw / 2, ny + 28, "/v1/integracao", "mono5", 15, c["nucleo"], anchor="middle"))
-    # pacotes de dados correndo pelos fios
     css = []
     for k, (d, cor, atraso) in enumerate(pacotes):
         corpo.append(f'<circle class="pk p{k}" r="5" fill="{cor}"/>')
@@ -181,13 +159,57 @@ def capa():
                "@keyframes fluxo{0%{offset-distance:0%;opacity:0}8%{opacity:1}42%{offset-distance:100%;opacity:1}"
                "48%,100%{offset-distance:100%;opacity:0}}"
                "@media (prefers-reduced-motion:reduce){.pk{display:none}}")
+    return corpo, css
 
-    (AQUI / "capa.svg").write_text(
-        svg(W, H, "".join(corpo), txt,
-            "Weslley Larroza, desenvolvedor full stack. Conecto sistemas que não se falam e automatizo o que ainda é manual.",
-            "".join(css)),
-        encoding="utf-8",
-    )
+
+def grade(x, y, w, h):
+    """Grade de pontos discreta, como a área de um editor de diagramas."""
+    return ('<defs><pattern id="pt" width="24" height="24" patternUnits="userSpaceOnUse">'
+            f'<circle cx="2" cy="2" r="1.3" fill="{COR["borda"]}"/></pattern></defs>'
+            f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="url(#pt)"/>')
+
+
+ROTULO_CAPA = ("Weslley Larroza, desenvolvedor full stack. Conecto sistemas que não se falam "
+               "e automatizo o que ainda é manual.")
+TECS = ["C#/.NET", "Python", "TypeScript", "Flutter", "SQL"]
+
+
+def capa():
+    W, H = 1200, 500
+    txt = Texto()
+    c = COR
+    corpo = [f'<rect width="{W}" height="{H}" fill="{c["tinta"]}"/>', grade(560, 0, W - 560, H)]
+    corpo.append(txt.t(64, 160, "Weslley Larroza", "titulo", 66, c["texto"], espaco=-1.2))
+    corpo.append(txt.t(66, 212, "Desenvolvedor full stack", "rotulo", 34, c["texto"], extra=' opacity=".82"'))
+    corpo.append(txt.t(66, 280, "// conecto sistemas que não se falam", "mono", 21, c["suave"]))
+    corpo.append(txt.t(66, 314, "// e automatizo o que ainda é manual", "mono", 21, c["suave"]))
+    xt = 66
+    for tec in TECS:
+        corpo.append(txt.t(xt, 400, tec, "mono5", 20, c["entrada"]))
+        xt += largura(tec, "mono5", 20) + 22
+    corpo.append(txt.t(66, 434, "Itajaí, SC", "mono", 18, c["suave"]))
+    d, css = diagrama(txt, [110, 200, 290, 380], 584, 172, 820, 150, 245, 150, 1030, 150)
+    corpo += d
+    (AQUI / "capa.svg").write_text(svg(W, H, "".join(corpo), txt, ROTULO_CAPA, "".join(css)), encoding="utf-8")
+
+
+def capa_mobile():
+    """Versão vertical da capa para telas estreitas: texto em cima, diagrama embaixo."""
+    W, H = 720, 860
+    txt = Texto()
+    c = COR
+    corpo = [f'<rect width="{W}" height="{H}" fill="{c["tinta"]}"/>', grade(0, 400, W, H - 400)]
+    corpo.append(txt.t(44, 112, "Weslley Larroza", "titulo", 76, c["texto"], espaco=-1.4))
+    corpo.append(txt.t(46, 170, "Desenvolvedor full stack", "rotulo", 40, c["texto"], extra=' opacity=".82"'))
+    corpo.append(txt.t(46, 236, "// conecto sistemas que não se falam", "mono", 25, c["suave"]))
+    corpo.append(txt.t(46, 274, "// e automatizo o que ainda é manual", "mono", 25, c["suave"]))
+    xt = 46
+    for tec in TECS:
+        corpo.append(txt.t(xt, 344, tec, "mono5", 25, c["entrada"]))
+        xt += largura(tec, "mono5", 25) + 22
+    d, css = diagrama(txt, [490, 572, 654, 736], 24, 200, 280, 154, 613, 200, 490, 206, fs=21, nh_no=52)
+    corpo += d
+    (AQUI / "capa-mobile.svg").write_text(svg(W, H, "".join(corpo), txt, ROTULO_CAPA, "".join(css)), encoding="utf-8")
 
 
 # ---------------------------------------------------------------- cards
@@ -228,11 +250,11 @@ COR_TEC = {
 def tecnologias(x, y, itens, txt, max_x):
     out = []
     for item in itens:
-        w = largura(item, "mono", 19) + 22
+        w = largura(item, "mono", 22) + 24
         if x + w > max_x:
             break
-        out.append(f'<circle cx="{x+6:.1f}" cy="{y-6}" r="6" fill="{COR_TEC.get(item, COR["suave"])}"/>')
-        out.append(txt.t(x + 20, y, item, "mono", 19, COR["texto"]))
+        out.append(f'<circle cx="{x+7:.1f}" cy="{y-7}" r="7" fill="{COR_TEC.get(item, COR["suave"])}"/>')
+        out.append(txt.t(x + 22, y, item, "mono", 22, COR["texto"]))
         x += w + 18
     return "".join(out), x
 
@@ -241,31 +263,31 @@ def card(p):
     txt = Texto()
     c = COR
     destaque = p.get("destaque")
-    W, H = (1200, 330) if destaque else (590, 280)
+    W, H = (1200, 350) if destaque else (590, 280)
     cor = c[p["cor"]]
     corpo = [
         f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="10" fill="{c["painel"]}" stroke="{c["borda"]}" stroke-width="2"/>',
     ]
     x0 = 44
-    corpo.append(txt.t(x0, 66, p["area"], "mono", 20, cor))
+    corpo.append(txt.t(x0, 66, p["area"], "mono", 22, cor))
     corpo.append(txt.t(x0, 118, p["titulo"], "titulo", 50 if destaque else 42, c["texto"], espaco=-0.5))
     for i, l in enumerate(p["desc"]):
-        corpo.append(txt.t(x0, 164 + i * 34, l, "texto", 26, c["suave"]))
+        corpo.append(txt.t(x0, 168 + i * 38, l, "texto", 30, c["suave"]))
     linha_tec, xf = tecnologias(x0, H - 44, p["stack"], txt, W - 30)
     corpo.append(linha_tec)
     if p.get("acao"):
-        w = largura(p["acao"], "mono5", 19) + 32
+        w = largura(p["acao"], "mono5", 22) + 34
         bx = W - 40 - w
-        corpo.append(f'<rect x="{bx:.1f}" y="{H-74}" width="{w:.1f}" height="44" rx="8" fill="{c["saida"]}"/>')
-        corpo.append(txt.t(bx + w / 2, H - 45, p["acao"], "mono5", 19, c["tinta"], anchor="middle"))
+        corpo.append(f'<rect x="{bx:.1f}" y="{H-78}" width="{w:.1f}" height="48" rx="8" fill="{c["saida"]}"/>')
+        corpo.append(txt.t(bx + w / 2, H - 46, p["acao"], "mono5", 22, c["tinta"], anchor="middle"))
     if p.get("numeros"):
         nx = 830
         for i, (n, rot) in enumerate(p["numeros"]):
-            yy = 104 + i * 122
+            yy = 112 + i * 128
             corpo.append(txt.t(nx, yy, n, "titulo", 62, c["saida"]))
             for j, l in enumerate(rot):
                 corpo.append(txt.t(nx, yy + 34 + j * 26, l, "texto", 22, c["texto"]))
-        corpo.append(f'<rect x="796" y="40" width="2" height="250" fill="{c["borda"]}"/>')
+        corpo.append(f'<rect x="796" y="44" width="2" height="262" fill="{c["borda"]}"/>')
     rotulo = f'{p["titulo"]}: {" ".join(p["desc"])}'
     (SAIDA / f'{p["arq"]}.svg').write_text(svg(W, H, "".join(corpo), txt, rotulo), encoding="utf-8")
 
@@ -273,6 +295,7 @@ def card(p):
 if __name__ == "__main__":
     SAIDA.mkdir(exist_ok=True)
     capa()
+    capa_mobile()
     for p in PROJETOS:
         card(p)
     print("SVGs gerados em", AQUI)

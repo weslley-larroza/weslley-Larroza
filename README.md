@@ -1,10 +1,15 @@
-<a href="https://weslleylarroza.com"><img width="100%" src="assets/capa.svg" alt="Weslley Larroza, desenvolvedor full stack. Conecto sistemas que não se falam e automatizo o que ainda é manual: e-mail, planilha, ERP e sites sem API passam por uma API e viram relatórios, painel web, app mobile e robô RPA." /></a>
+<a href="https://weslleylarroza.com">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/capa-mobile.svg">
+    <img width="100%" src="assets/capa.svg" alt="Weslley Larroza, desenvolvedor full stack. Conecto sistemas que não se falam e automatizo o que ainda é manual: e-mail, planilha, ERP e sites sem API passam por uma API e viram relatórios, painel web, app mobile e robô RPA." />
+  </picture>
+</a>
 
-**[weslleylarroza.com](https://weslleylarroza.com)** &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/weslley-larroza-b8bb57213) &nbsp;|&nbsp; [weslleylarroza@outlook.com](mailto:weslleylarroza@outlook.com)
+**[weslleylarroza.com](https://weslleylarroza.com)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/weslley-larroza-b8bb57213) &nbsp;·&nbsp; [weslleylarroza@outlook.com](mailto:weslleylarroza@outlook.com)
 
 ## Sobre mim
 
-Desenvolvedor full stack que veio da infraestrutura de TI. Antes de escrever código, vou entender como a operação roda de verdade: quem digita o quê, onde a planilha trava, qual conferência ainda é feita no olho. Depois disso entram as APIs, as integrações e os robôs que tiram essas tarefas do manual.
+Vim da infraestrutura de TI, e isso ainda guia como eu programo: antes do código, entendo o caminho que o dado faz hoje. Quem digita o quê, onde a planilha trava, qual sistema não conversa com o outro. Depois entram a API que liga as pontas, a integração que tira a digitação dupla e o robô que assume o que ainda é feito na mão.
 
 Tecnólogo em Análise e Desenvolvimento de Sistemas (Uniasselvi), com Bootcamp TOTVS de Engenharia de Dados e ML e as trilhas AI-102 e AI-900.
 
@@ -21,20 +26,17 @@ Mais projetos, formação e certificados em [weslleylarroza.com](https://weslley
 
 ### Construindo agora
 
-- Um WMS para armazém frigorífico com vários depositantes, começando pelo fluxo de exportação
-- Um painel de operação logística para exportação, da programação de cargas ao embarque
-- Leitura de e-mails de programação com IA para montar a pré-programação de cargas automaticamente
+- **WMS multi-depositante**: sistema de gestão de armazém com vários clientes no mesmo estoque, começando pelo fluxo de saída
+- **Painel de operação**: uma tela que acompanha cada pedido do planejamento à entrega
+- **E-mail para dados com IA**: lê mensagens em texto livre e transforma em registros estruturados, sem ninguém redigitar
 
 ## Stack
 
-| Área | Com o que trabalho |
-| --- | --- |
-| Back-end | C# e .NET (APIs REST), Python (FastAPI, Flask), NestJS, PHP |
-| Automação e integração | RPA em Python, Playwright, PyAutoGUI, OpenCV, N8N, TOTVS Fluig |
-| Web e mobile | JavaScript, TypeScript, HTML e CSS, Flutter e Dart |
-| Dados | SQL Server, PostgreSQL, MySQL, SQLite, Supabase |
-| Nuvem e infra | AWS (S3, SQS), Docker, GitHub Actions, Linux, Azure AI |
-
+- **Back-end**: C# e .NET (APIs REST), Python (FastAPI, Flask), NestJS, PHP
+- **Automação e integração**: RPA em Python, Playwright, PyAutoGUI, OpenCV, N8N, TOTVS Fluig
+- **Web e mobile**: JavaScript, TypeScript, HTML e CSS, Flutter e Dart
+- **Dados**: SQL Server, PostgreSQL, MySQL, SQLite, Supabase
+- **Nuvem e infra**: AWS (S3, SQS), Docker, GitHub Actions, Linux, Azure AI
 
 ---
 
