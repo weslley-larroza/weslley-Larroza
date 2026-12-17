@@ -11,6 +11,8 @@
 
 Vim da infraestrutura de TI, e isso ainda guia como eu programo: antes do código, entendo o caminho que o dado faz hoje. Quem digita o quê, onde a planilha trava, qual sistema não conversa com o outro. Depois entram a API que liga as pontas, a integração que tira a digitação dupla e o robô que assume o que ainda é feito na mão.
 
+Uma das minhas prioridades é tirar processos de planilhas e levar para painéis: cada etapa num lugar só, com histórico de quem fez o quê, menos retrabalho e menos gasto para a empresa, e o processo andando mais rápido.
+
 Tecnólogo em Análise e Desenvolvimento de Sistemas (Uniasselvi), com Bootcamp TOTVS de Engenharia de Dados e ML e as trilhas AI-102 e AI-900.
 
 ## Projetos
